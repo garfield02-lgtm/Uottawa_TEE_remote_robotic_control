@@ -1,0 +1,11 @@
+# ROS 2 build folders
+install/
+build/
+log/
+
+# Python bytecode
+__pycache__/
+*.py[cod]
+
+# Local IDE settings
+.vscode/
