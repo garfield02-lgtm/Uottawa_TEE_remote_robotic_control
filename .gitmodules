@@ -1,0 +1,72 @@
+[submodule "src/DynamixelSDK"]
+	path = src/DynamixelSDK
+	url = https://github.com/ROBOTIS-GIT/DynamixelSDK.git
+[submodule "src/bio_ik"]
+	path = src/bio_ik
+	url = https://github.com/PickNikRobotics/bio_ik.git
+[submodule "src/control_msgs"]
+	path = src/control_msgs
+	url = https://github.com/ros-controls/control_msgs.git
+[submodule "src/control_toolbox"]
+	path = src/control_toolbox
+	url = https://github.com/ros-controls/control_toolbox.git
+[submodule "src/gz_ros2_control"]
+	path = src/gz_ros2_control
+	url = https://github.com/ros-controls/gz_ros2_control.git
+[submodule "src/moveit2"]
+	path = src/moveit2
+	url = https://github.com/garfield02-lgtm/moveit2-private.git
+[submodule "src/moveit2_tutorials"]
+	path = src/moveit2_tutorials
+	url = https://github.com/garfield02-lgtm/moveit2_tutorials-private.git
+[submodule "src/moveit_msgs"]
+	path = src/moveit_msgs
+	url = https://github.com/moveit/moveit_msgs.git
+[submodule "src/moveit_resources"]
+	path = src/moveit_resources
+	url = https://github.com/moveit/moveit_resources.git
+[submodule "src/moveit_task_constructor"]
+	path = src/moveit_task_constructor
+	url = https://github.com/moveit/moveit_task_constructor.git
+[submodule "src/moveit_visual_tools"]
+	path = src/moveit_visual_tools
+	url = https://github.com/moveit/moveit_visual_tools
+[submodule "src/picknik_controllers"]
+	path = src/picknik_controllers
+	url = https://github.com/picknikrobotics/picknik_controllers.git
+[submodule "src/ros2_control"]
+	path = src/ros2_control
+	url = https://github.com/ros-controls/ros2_control.git
+[submodule "src/ros2_control_cmake"]
+	path = src/ros2_control_cmake
+	url = https://github.com/ros-controls/ros2_control_cmake.git
+[submodule "src/ros2_controllers"]
+	path = src/ros2_controllers
+	url = https://github.com/ros-controls/ros2_controllers.git
+[submodule "src/ros2_kortex"]
+	path = src/ros2_kortex
+	url = https://github.com/garfield02-lgtm/ros2_kortex-private.git
+[submodule "src/ros2_robotiq_gripper"]
+	path = src/ros2_robotiq_gripper
+	url = https://github.com/picknikrobotics/ros2_robotiq_gripper.git
+[submodule "src/ros_gz"]
+	path = src/ros_gz
+	url = https://github.com/gazebosim/ros_gz.git
+[submodule "src/rviz_visual_tools"]
+	path = src/rviz_visual_tools
+	url = https://github.com/PickNikRobotics/rviz_visual_tools.git
+[submodule "src/serial"]
+	path = src/serial
+	url = https://github.com/tylerjw/serial.git
+[submodule "src/turtlebot3"]
+	path = src/turtlebot3
+	url = https://github.com/ROBOTIS-GIT/turtlebot3.git
+[submodule "src/turtlebot3_msgs"]
+	path = src/turtlebot3_msgs
+	url = https://github.com/ROBOTIS-GIT/turtlebot3_msgs.git
+[submodule "src/turtlebot3_simulations"]
+	path = src/turtlebot3_simulations
+	url = https://github.com/ROBOTIS-GIT/turtlebot3_simulations.git
+[submodule "turtlebot3_labs"]
+	path = turtlebot3_labs
+	url = https://github.com/garfield02-lgtm/final_project-repository.git
